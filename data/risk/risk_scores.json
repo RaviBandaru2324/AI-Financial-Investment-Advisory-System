@@ -1,0 +1,341 @@
+[
+    {
+        "symbol": "^GSPC",
+        "volatility": 0.012162490255517876,
+        "max_drawdown": 0.5677538774277283,
+        "VaR_95": 0.0183816305378511,
+        "beta": 1.00015762925599,
+        "vol_score": 30.41,
+        "mdd_score": 94.63,
+        "var_score": 36.76,
+        "beta_score": 50.01,
+        "final_risk_score": 53.89,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The Value-at-Risk is relatively stable.",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "^DJI",
+        "volatility": 0.011537942471542583,
+        "max_drawdown": 0.5377856040192825,
+        "VaR_95": 0.017005301147346275,
+        "beta": -0.04883399922928488,
+        "vol_score": 28.84,
+        "mdd_score": 89.63,
+        "var_score": 34.01,
+        "beta_score": 2.44,
+        "final_risk_score": 44.15,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The Value-at-Risk is relatively stable.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "^IXIC",
+        "volatility": 0.015201483680321712,
+        "max_drawdown": 0.736886363416217,
+        "VaR_95": 0.02478148690833415,
+        "beta": -0.03980049666511641,
+        "vol_score": 38.0,
+        "mdd_score": 100.0,
+        "var_score": 49.56,
+        "beta_score": 1.99,
+        "final_risk_score": 53.51,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The Value-at-Risk is relatively stable.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "^NSEI",
+        "volatility": 0.010256902100494064,
+        "max_drawdown": 0.38439852452742096,
+        "VaR_95": 0.01485703180534618,
+        "beta": -0.021426923499115576,
+        "vol_score": 25.64,
+        "mdd_score": 64.07,
+        "var_score": 29.71,
+        "beta_score": 1.07,
+        "final_risk_score": 34.3,
+        "risk_label": "LOW",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The Value-at-Risk is relatively stable.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: LOW \u2014 suitable for conservative portfolios."
+        ]
+    },
+    {
+        "symbol": "GC=F",
+        "volatility": 0.01102765514436117,
+        "max_drawdown": 0.44363844125895235,
+        "VaR_95": 0.01759247729331195,
+        "beta": -0.007556086465736891,
+        "vol_score": 27.57,
+        "mdd_score": 73.94,
+        "var_score": 35.18,
+        "beta_score": 0.38,
+        "final_risk_score": 38.92,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The Value-at-Risk is relatively stable.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "SI=F",
+        "volatility": 0.019918080034858326,
+        "max_drawdown": 0.7584595804147047,
+        "VaR_95": 0.03147679923017202,
+        "beta": 0.01395806537395066,
+        "vol_score": 49.8,
+        "mdd_score": 100.0,
+        "var_score": 62.95,
+        "beta_score": 0.7,
+        "final_risk_score": 60.12,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "CL=F",
+        "volatility": 0.04914645919101008,
+        "max_drawdown": 1.2589992622135169,
+        "VaR_95": 0.037581421083262755,
+        "beta": 0.0700150648301098,
+        "vol_score": 100.0,
+        "mdd_score": 100.0,
+        "var_score": 75.16,
+        "beta_score": 3.5,
+        "final_risk_score": 80.56,
+        "risk_label": "HIGH",
+        "risk_explanation": [
+            "This asset shows high price volatility, making it sensitive to market swings.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: HIGH \u2014 suitable only for aggressive investors."
+        ]
+    },
+    {
+        "symbol": "NG=F",
+        "volatility": 0.03767867119787822,
+        "max_drawdown": 0.9036285623406435,
+        "VaR_95": 0.05550827482983957,
+        "beta": 0.1379158629214254,
+        "vol_score": 94.2,
+        "mdd_score": 100.0,
+        "var_score": 100.0,
+        "beta_score": 6.9,
+        "final_risk_score": 84.0,
+        "risk_label": "HIGH",
+        "risk_explanation": [
+            "This asset shows high price volatility, making it sensitive to market swings.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: HIGH \u2014 suitable only for aggressive investors."
+        ]
+    },
+    {
+        "symbol": "BTC-USD",
+        "volatility": 0.03529700921352028,
+        "max_drawdown": 0.8339900882218974,
+        "VaR_95": 0.053124642983331756,
+        "beta": 0.005004380144261076,
+        "vol_score": 88.24,
+        "mdd_score": 100.0,
+        "var_score": 100.0,
+        "beta_score": 0.25,
+        "final_risk_score": 80.92,
+        "risk_label": "HIGH",
+        "risk_explanation": [
+            "This asset shows high price volatility, making it sensitive to market swings.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: HIGH \u2014 suitable only for aggressive investors."
+        ]
+    },
+    {
+        "symbol": "ETH-USD",
+        "volatility": 0.04459979903649384,
+        "max_drawdown": 0.9396254038538314,
+        "VaR_95": 0.0681766169180677,
+        "beta": 0.037809965113970036,
+        "vol_score": 100.0,
+        "mdd_score": 100.0,
+        "var_score": 100.0,
+        "beta_score": 1.89,
+        "final_risk_score": 85.28,
+        "risk_label": "HIGH",
+        "risk_explanation": [
+            "This asset shows high price volatility, making it sensitive to market swings.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: HIGH \u2014 suitable only for aggressive investors."
+        ]
+    },
+    {
+        "symbol": "AAPL",
+        "volatility": 0.02359842356424458,
+        "max_drawdown": 0.7931821049416988,
+        "VaR_95": 0.03404959336552355,
+        "beta": -0.05669370904836017,
+        "vol_score": 59.0,
+        "mdd_score": 100.0,
+        "var_score": 68.1,
+        "beta_score": 2.83,
+        "final_risk_score": 64.69,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "MSFT",
+        "volatility": 0.0184666876831968,
+        "max_drawdown": 0.5912034793002245,
+        "VaR_95": 0.027700417796850573,
+        "beta": -0.12607382694271518,
+        "vol_score": 46.17,
+        "mdd_score": 98.53,
+        "var_score": 55.4,
+        "beta_score": 6.3,
+        "final_risk_score": 57.74,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The Value-at-Risk is relatively stable.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "GOOG",
+        "volatility": 0.019088015762718655,
+        "max_drawdown": 0.6529476078105549,
+        "VaR_95": 0.027891037334061317,
+        "beta": -0.01330667224300093,
+        "vol_score": 47.72,
+        "mdd_score": 100.0,
+        "var_score": 55.78,
+        "beta_score": 0.67,
+        "final_risk_score": 57.96,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The Value-at-Risk is relatively stable.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    },
+    {
+        "symbol": "AMZN",
+        "volatility": 0.029719009263060883,
+        "max_drawdown": 0.86986376229967,
+        "VaR_95": 0.0398337249752255,
+        "beta": 0.02339459553323735,
+        "vol_score": 74.3,
+        "mdd_score": 100.0,
+        "var_score": 79.67,
+        "beta_score": 1.17,
+        "final_risk_score": 72.11,
+        "risk_label": "HIGH",
+        "risk_explanation": [
+            "This asset shows high price volatility, making it sensitive to market swings.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: HIGH \u2014 suitable only for aggressive investors."
+        ]
+    },
+    {
+        "symbol": "TSLA",
+        "volatility": 0.03627914660592568,
+        "max_drawdown": 0.736322174421912,
+        "VaR_95": 0.051539485134164766,
+        "beta": 0.31200358188486854,
+        "vol_score": 90.7,
+        "mdd_score": 100.0,
+        "var_score": 100.0,
+        "beta_score": 15.6,
+        "final_risk_score": 84.08,
+        "risk_label": "HIGH",
+        "risk_explanation": [
+            "This asset shows high price volatility, making it sensitive to market swings.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: HIGH \u2014 suitable only for aggressive investors."
+        ]
+    },
+    {
+        "symbol": "NVDA",
+        "volatility": 0.035486982054768884,
+        "max_drawdown": 0.897224320424378,
+        "VaR_95": 0.051238599341777796,
+        "beta": -0.014316422423213572,
+        "vol_score": 88.72,
+        "mdd_score": 100.0,
+        "var_score": 100.0,
+        "beta_score": 0.72,
+        "final_risk_score": 81.16,
+        "risk_label": "HIGH",
+        "risk_explanation": [
+            "This asset shows high price volatility, making it sensitive to market swings.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: HIGH \u2014 suitable only for aggressive investors."
+        ]
+    },
+    {
+        "symbol": "META",
+        "volatility": 0.024718602281586653,
+        "max_drawdown": 0.7673609153644646,
+        "VaR_95": 0.035157176452569834,
+        "beta": 0.06225059607870812,
+        "vol_score": 61.8,
+        "mdd_score": 100.0,
+        "var_score": 70.31,
+        "beta_score": 3.11,
+        "final_risk_score": 66.16,
+        "risk_label": "MEDIUM",
+        "risk_explanation": [
+            "The asset has relatively low volatility.",
+            "Historical drawdowns have been large, indicating significant risk during downturns.",
+            "The 95% Value-at-Risk is high, meaning the asset can experience large short-term losses.",
+            "It moves slower than the overall market (low beta).",
+            "Overall risk level: MEDIUM \u2014 suitable for moderate-risk investors."
+        ]
+    }
+]

@@ -1,0 +1,8 @@
+{
+    "n_estimators": 574,
+    "learning_rate": 0.1489747430586217,
+    "max_depth": 9,
+    "subsample": 0.631057938272804,
+    "colsample_bytree": 0.8402598467755383,
+    "min_child_weight": 1
+}
